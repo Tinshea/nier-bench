@@ -1,0 +1,10 @@
+build/
+results/
+backup/
+saves/
+*.dat
+config/local.toml
+tools/presentmon/
+__pycache__/
+*.pyc
+.venv/

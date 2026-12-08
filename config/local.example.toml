@@ -1,0 +1,7 @@
+# Copy to config/local.toml (ignored by git) and adjust. Empty values are auto-detected by `nierbench doctor`.
+game_dir = ""            # ...\steamapps\common\NieRAutomata
+launcher_dir = ""        # ...\YoRHa Protocol Launcher (folder that contains assets\bins\NAMS.exe)
+launch_shortcut = ""     # desktop shortcut that starts the game through NAMS
+saves_dir = ""          # ...\Documents\My Games\NieR_Automata
+benchmark_slot = 2       # save slot reserved for the benchmark (0, 1 or 2), see SPEC.md section 6.1
+backup_dir = ""          # where safety copies go (outside the repository)
